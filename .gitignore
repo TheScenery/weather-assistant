@@ -1,0 +1,6 @@
+.env
+user_preferences.json
+__pycache__/
+*.pyc
+.venv/
+venv/
